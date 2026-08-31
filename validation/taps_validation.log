@@ -1,0 +1,9 @@
+[taps-validate] task=E:\Taskbeacon\H000134-contour-integration-task contracts=v0.2.0
++ [PASS] taskbeacon
+! [WARN] required_files
+  - WARN: Missing recommended path: outputs/
+  suggestion: Add recommended paths for easier operations and artifact management.
++ [PASS] config_web
++ [PASS] runtime_main_ts
++ [PASS] runtime_trial_ts
+[taps-validate] summary: PASS=4 WARN=1 FAIL=0

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "provenance": "Real production-preview diagnostic using genuine Browser/CUA keypresses and actual Download buttons; synthetic subject134, not human data",
+  "logical_trials": 10,
+  "raw_stages": 62,
+  "complete_factor_cells": 10,
+  "correct": 8,
+  "wrong": 1,
+  "missing": 1,
+  "first_trial_interval_s": [
+    1.0101999998092595,
+    1.002900000095373,
+    1.0032000000476842
+  ],
+  "omission_close_s": 4.0005,
+  "dom_images": 20,
+  "array_dimensions_css_px": [
+    512,
+    512
+  ],
+  "console_warnings_errors": 0,
+  "preload_evidence": "Fresh task134 URL and Start reached only after await Promise.all of all200 Image.decode calls and intrinsic512\u00b2 validation; all decoded references retained and checked at buildTrials. No per-image decode timestamp instrumented. Separate200 productionHTTP SHA check.",
+  "limitations": [
+    "Public100 research plan tested via real recorder fixture, not100trial browser completion",
+    "Software timer/onset spans are not physical refresh/photodiode timing",
+    "Uncalibrated pixel-based task; no human pilot, norms, eye tracking or threshold estimate"
+  ]
+}

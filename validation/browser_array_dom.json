@@ -1,0 +1,702 @@
+[
+  {
+    "trial": 1,
+    "item": "b75_01",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b75_01_null-CK073yHL.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 1,
+    "item": "b75_01",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b75_01_signal-DxSCC8g_.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 2,
+    "item": "b30_00",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b30_00_null-CcRV7rOy.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 2,
+    "item": "b30_00",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b30_00_signal-c4y2H245.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 3,
+    "item": "b75_00",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b75_00_signal-Cyuu2_sG.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 3,
+    "item": "b75_00",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b75_00_null-D0pTEixU.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 4,
+    "item": "b60_01",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b60_01_null-BYTK1mNi.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 4,
+    "item": "b60_01",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b60_01_signal-Bm2jv7UN.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 5,
+    "item": "b45_00",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b45_00_null-Bd7Swf5L.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 5,
+    "item": "b45_00",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b45_00_signal-Dv85EAUg.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 6,
+    "item": "b30_01",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b30_01_signal-CgX8i_sz.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 6,
+    "item": "b30_01",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b30_01_null-Dtz_x_l0.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 7,
+    "item": "b15_01",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b15_01_signal-COlKdb83.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 7,
+    "item": "b15_01",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b15_01_null-ArxupS1k.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 8,
+    "item": "b15_00",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b15_00_null-ClhBM7jD.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 8,
+    "item": "b15_00",
+    "firstKind": "null",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b15_00_signal-bfd_V3YP.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 9,
+    "item": "b45_01",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b45_01_signal-BJwPvRv7.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 9,
+    "item": "b45_01",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b45_01_null-G0dxUNcq.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 10,
+    "item": "b60_00",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b60_00_signal-t_O1qoWC.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  },
+  {
+    "trial": 10,
+    "item": "b60_00",
+    "firstKind": "signal",
+    "images": [
+      {
+        "box": {
+          "bottom": 616,
+          "height": 512,
+          "left": 376.3333435058594,
+          "right": 888.3333435058594,
+          "top": 104,
+          "width": 512,
+          "x": 376.3333435058594,
+          "y": 104
+        },
+        "complete": true,
+        "fit": "contain",
+        "naturalHeight": 512,
+        "naturalWidth": 512,
+        "src": "http://127.0.0.1:4194/assets/b60_00_null-CL3hyfxN.png"
+      }
+    ],
+    "stage": {
+      "bottom": 720,
+      "height": 720,
+      "left": 74.33333587646484,
+      "right": 1190.3333358764648,
+      "top": 0,
+      "width": 1116,
+      "x": 74.33333587646484,
+      "y": 0
+    },
+    "text": ""
+  }
+]

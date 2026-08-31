@@ -1,0 +1,23 @@
+[
+  {
+    "source": "C:/Users/frued/Downloads/H000134-contour-integration-task_raw.jsonl",
+    "target": "E:/Taskbeacon/H000134-contour-integration-task/validation/browser_raw.jsonl",
+    "bytes": 85147,
+    "sha256": "7aac3a67133802ac53edc11c43e63f80597f51ce5ee689d8a3e711ce7ef234dc",
+    "method": "Actual browser Download button and completed filesystem file"
+  },
+  {
+    "source": "C:/Users/frued/Downloads/H000134-contour-integration-task_reduced.csv",
+    "target": "E:/Taskbeacon/H000134-contour-integration-task/validation/browser_reduced.csv",
+    "bytes": 28666,
+    "sha256": "f3d6767df638fba0905b9e3e575f5a0f49c2cff4e6c87b4389fa4f822dd63b54",
+    "method": "Actual browser Download button and completed filesystem file"
+  },
+  {
+    "source": "C:/Users/frued/Downloads/H000134-contour-integration-task_reduced.json",
+    "target": "E:/Taskbeacon/H000134-contour-integration-task/validation/browser_reduced.json",
+    "bytes": 140891,
+    "sha256": "d94a66339fc886964ed4f5feac1199ed12e44b874ca81f674ddae2cf70969f83",
+    "method": "Actual browser Download button and completed filesystem file"
+  }
+]

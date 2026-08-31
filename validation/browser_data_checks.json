@@ -1,0 +1,232 @@
+{
+  "status": "PASS",
+  "provenance": "Real production-preview diagnostic using genuine Browser/CUA keypresses and actual Download buttons; synthetic subject134, not human data",
+  "logical_trials": 10,
+  "raw_stages": 62,
+  "complete_factor_cells": 10,
+  "correct": 8,
+  "wrong": 1,
+  "missing": 1,
+  "phase_spans": [
+    {
+      "trial_id": 1,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.0101999998092595
+    },
+    {
+      "trial_id": 1,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.002900000095373
+    },
+    {
+      "trial_id": 1,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.0032000000476842
+    },
+    {
+      "trial_id": 2,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.0017999999523184
+    },
+    {
+      "trial_id": 2,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.0043000001907316
+    },
+    {
+      "trial_id": 2,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.0016999998092686
+    },
+    {
+      "trial_id": 3,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.002399999856948
+    },
+    {
+      "trial_id": 3,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.0017999999523255
+    },
+    {
+      "trial_id": 3,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.0021000001430451
+    },
+    {
+      "trial_id": 4,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.0035000000000025
+    },
+    {
+      "trial_id": 4,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.0047999999523114
+    },
+    {
+      "trial_id": 4,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.002599999904632
+    },
+    {
+      "trial_id": 5,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.001299999952309
+    },
+    {
+      "trial_id": 5,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.0026000001430475
+    },
+    {
+      "trial_id": 5,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.0035999999046368
+    },
+    {
+      "trial_id": 6,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.0020000000000095
+    },
+    {
+      "trial_id": 6,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.002799999952316
+    },
+    {
+      "trial_id": 6,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.0024000000953635
+    },
+    {
+      "trial_id": 7,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.0026000001430617
+    },
+    {
+      "trial_id": 7,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.0030000000000001
+    },
+    {
+      "trial_id": 7,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.0022000000476794
+    },
+    {
+      "trial_id": 8,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.0017999999523113
+    },
+    {
+      "trial_id": 8,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.0105000000000075
+    },
+    {
+      "trial_id": 8,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.0027000000476818
+    },
+    {
+      "trial_id": 9,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.0022000000476794
+    },
+    {
+      "trial_id": 9,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.0018999998569456
+    },
+    {
+      "trial_id": 9,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.002700000047696
+    },
+    {
+      "trial_id": 10,
+      "phase": "interval_one",
+      "next_stage_onset_span_s": 1.0028999998569503
+    },
+    {
+      "trial_id": 10,
+      "phase": "gap",
+      "next_stage_onset_span_s": 1.00310000014305
+    },
+    {
+      "trial_id": 10,
+      "phase": "interval_two",
+      "next_stage_onset_span_s": 1.0022000000476794
+    }
+  ],
+  "first_trial_interval_s": [
+    1.0101999998092595,
+    1.002900000095373,
+    1.0032000000476842
+  ],
+  "omission_close_s": 4.0005,
+  "summary": {
+    "conditions": [
+      {
+        "bend_deg": 15,
+        "total": 2,
+        "valid": 2,
+        "missing": 0,
+        "correct": 2,
+        "accuracy_all": 1,
+        "accuracy_valid": 1
+      },
+      {
+        "bend_deg": 30,
+        "total": 2,
+        "valid": 2,
+        "missing": 0,
+        "correct": 1,
+        "accuracy_all": 0.5,
+        "accuracy_valid": 0.5
+      },
+      {
+        "bend_deg": 45,
+        "total": 2,
+        "valid": 2,
+        "missing": 0,
+        "correct": 2,
+        "accuracy_all": 1,
+        "accuracy_valid": 1
+      },
+      {
+        "bend_deg": 60,
+        "total": 2,
+        "valid": 2,
+        "missing": 0,
+        "correct": 2,
+        "accuracy_all": 1,
+        "accuracy_valid": 1
+      },
+      {
+        "bend_deg": 75,
+        "total": 2,
+        "valid": 1,
+        "missing": 1,
+        "correct": 1,
+        "accuracy_all": 0.5,
+        "accuracy_valid": 1
+      }
+    ],
+    "physical_calibration": false,
+    "human_pilot": false,
+    "threshold_estimated": false
+  },
+  "dom_images": 20,
+  "array_dimensions_css_px": [
+    512,
+    512
+  ],
+  "console_warnings_errors": 0,
+  "preload_evidence": "Fresh task134 URL and Start reached only after await Promise.all of all200 Image.decode calls and intrinsic512\u00b2 validation; all decoded references retained and checked at buildTrials. No per-image decode timestamp instrumented. Separate200 productionHTTP SHA check.",
+  "limitations": [
+    "Public100 research plan tested via real recorder fixture, not100trial browser completion",
+    "Software timer/onset spans are not physical refresh/photodiode timing",
+    "Uncalibrated pixel-based task; no human pilot, norms, eye tracking or threshold estimate"
+  ]
+}

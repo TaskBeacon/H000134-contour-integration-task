@@ -1,0 +1,4 @@
+# Preserve actual downloaded evidence bytes on every platform.
+/validation/browser_raw.jsonl -text
+/validation/browser_reduced.csv -text
+/validation/browser_reduced.json -text

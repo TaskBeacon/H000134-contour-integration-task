@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "date": "2026-08-31",
+  "task": "H000134-contour-integration-task",
+  "canonical": "T000134-contour-integration-task",
+  "runtime_commit": "91d0537eb874933cb504fe675203c83b598c1514",
+  "shared_framework_changes": false,
+  "checks": [
+    {"name":"canonical native five gates","status":"PASS","evidence":"../../T000134-contour-integration-task/validation/gate_report.json"},
+    {"name":"source and all owned TS tests typecheck","status":"PASS","evidence":"tsconfig.json; tsc.log"},
+    {"name":"runtime and parity tests","status":"PASS","evidence":"tests.log; 29 tests, 9 files, 8 owned tests"},
+    {"name":"TAPS web","status":"PASS_WITH_WARNING","evidence":"taps_validation.log; optional outputs folder absent"},
+    {"name":"full shared production build","status":"PASS","evidence":"build.log"},
+    {"name":"isolated diagnostic production build","status":"PASS","evidence":"build_diagnostic.log"},
+    {"name":"200 actual production PNG HTTP bytes","status":"PASS","evidence":"production_assets.json"},
+    {"name":"real browser diagnostic and three downloads","status":"PASS","evidence":"browser_data_checks.json; download_receipts.json"},
+    {"name":"actual screenshot and geometry review","status":"PASS","evidence":"browser_array_dom.json; browser_instruction.png; browser_array_1_null.png; browser_complete.png"},
+    {"name":"full100 research recorder and summary","status":"PASS","evidence":"full_research_recorder.json"},
+    {"name":"final plot round4 parent visual review","status":"PASS","evidence":"../references/task_plot_review.md"}
+  ],
+  "provenance":"All test identities, responses and recorder fixtures are synthetic software validation; no human pilot.",
+  "limitations":["Uncalibrated pixel-based adaptation; no physical visual-angle, gamma or display-onset certification","No human norms, threshold estimate or eye tracking","Native nominal4s report measured3.94878–4.05132s under frame quantization; browser omission4.0005s; nominal parity is not physical deadline equality","Browser completion used10 unchanged-timing trials covering all10 cells; full100 was verified through recorder fixtures, not browser completion","Null connectivity proxy and pair matching constrain nuisance cues but do not prove absence of every accidental perceptual contour","All200 decodes are awaited before Start; per-image decode timestamps and cache-hit metrics were not instrumented"]
+}
