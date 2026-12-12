@@ -12,6 +12,36 @@ const fixture=JSON.parse(fs.readFileSync(root+'/validation/parity_oracle.json','
 function makeSettings(id=134){const s=TaskSettings.from_dict(cfg.task_config);s.triggers=cfg.trigger_config;s.add_subinfo({subject_id:id});return s;}
 const bank=new StimBank(cfg.stim_config),runtime={getReducedRows:()=>[],sumReducedField:()=>0};
 describe('canonical contour integration',()=>{
+ it('records the actual stimulus, scheduling seed and demo provenance',()=>{
+  const settings=makeSettings(999);
+  settings.preview_mode='demo';
+  const rows=buildTrials(settings,bank).filter(t=>!t.exclude_from_reduced);
+  for(const row of rows){
+   expect(row.trial_state).toMatchObject({subject_id:999,schedule_seed:135030,run_mode:'demo'});
+   const spec=decode(row.condition);
+   const images=['signal','null'].map(kind=>spec.item_id+'_'+kind);
+   if(spec.target_interval===2)images.reverse();
+   expect(row.units.map(u=>u.context?.stim_id)).toEqual(['fixation',images[0],null,images[1],'report_prompt',null]);
+  }
+  expect(settings.assigned_conditions).toEqual(rows.map(r=>r.condition));
+ });
+ it('rejects duplicate bends, weights, key collisions, invalid ids and inconsistent block lengths',()=>{
+  for(const bad of [{conditions:['bend_15','bend_30','bend_45','bend_60','bend_60']},
+    {condition_weights:[1,1,1,1,1]},{first_key:'j'},{subject_id:'101.0'},
+    {diagnostic:true},{trial_per_block:0}]){
+   expect(()=>buildTrials(Object.assign(makeSettings(),bad),bank)).toThrow();
+  }
+ });
+ it('checks the unscaled viewport again at stage entry',()=>{
+  const row=buildTrials(makeSettings(),bank).find(t=>!t.exclude_from_reduced)!;
+  try{
+   vi.stubGlobal('innerWidth',599);
+   for(const unit of row.units){
+    const guard=unit.when as ()=>boolean;
+    expect(guard).toThrow(/600 CSS pixels/);
+   }
+  }finally{vi.unstubAllGlobals();}
+ });
  it('records all 100 research trials, two blocks, break and retained omissions through the real recorder',()=>{
   const recorder=new ExecutionRecorder(),trials=buildTrials(makeSettings(),bank);let ordinal=0;
   for(const t of trials){
@@ -26,7 +56,9 @@ describe('canonical contour integration',()=>{
   expect(rows.filter(r=>r.block_id==='block_1')).toHaveLength(50);expect(rows.filter(r=>r.block_id==='block_2')).toHaveLength(50);
   expect(rows.filter(r=>r.missing_response)).toHaveLength(1);expect(rows.at(-1)?.session_summary).toEqual(summarize(rows));
   expect(toCsv(rows).split('\n')).toHaveLength(101);
-  fs.writeFileSync(root+'/validation/full_research_recorder.json',JSON.stringify({status:'PASS',provenance:'Synthetic stage fixtures through actual ExecutionRecorder and task finalizers; not browser/human/timing evidence',logical_rows:100,raw_rows:603,blocks:[50,50],conditions:rows.map(r=>r.condition),summary:rows.at(-1)?.session_summary},null,2));
+  const archived=JSON.parse(fs.readFileSync(root+'/validation/full_research_recorder.json','utf8'));
+  expect(rows.map(r=>r.condition)).toEqual(archived.conditions);
+  expect(rows.at(-1)?.session_summary).toEqual(archived.summary);
  });
  it('preserves byte-identical config and exact native seeded100trial plans',()=>{
   expect(yaml).toBe(fs.readFileSync(path.resolve(root,'../T000134-contour-integration-task/config/config.yaml'),'utf8'));
@@ -42,7 +74,10 @@ describe('canonical contour integration',()=>{
   const d=parsePsyflowConfig(text),s=TaskSettings.from_dict(d.task_config);s.triggers=d.trigger_config;s.add_subinfo({subject_id:134});
   const plan=makeSchedule(s),trials=buildTrials(s,new StimBank(d.stim_config));expect(plan).toHaveLength(10);expect(trials).toHaveLength(12);
   expect(new Set(plan.map(x=>{const v=decode(x);return `${v.bend_deg}|${v.target_interval}`})).size).toBe(10);
-  for(const t of trials.filter(t=>!t.exclude_from_reduced))expect(t.units.map(u=>u.duration)).toEqual([.5,1,1,1,4,.3]);
+  for(const t of trials.filter(t=>!t.exclude_from_reduced)){
+   expect(t.units.map(u=>u.duration)).toEqual([.5,1,1,1,4,.3]);
+   expect(t.trial_state).toMatchObject({run_mode:'qa',subject_id:134,schedule_seed:134165});
+  }
  });
  it('preserves realtrial phaseorder, nominaldurations, responsekeys and displayedassetorder',()=>{
   for(const target of [1,2]){const t=new TrialBuilder({trial_id:1,block_id:'block_1',trial_index:0,condition:`b15_00|${target}`});run_trial(t,t.condition,{settings:makeSettings(),stimBank:bank});const c=t.build();

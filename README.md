@@ -4,7 +4,7 @@
 |---|---|
 | ID | H000134 |
 | Name | Contour Integration Task |
-| Date Updated | 2026-08-31 |
+| Date Updated | 2026-12-12 |
 | PsyFlow Version | 0.1.12 |
 | PsychoPy Version | 2025.2.4 |
 | Modality | behavior |
@@ -21,6 +21,10 @@ This source-only web task runs in the shared [TaskBeacon runner](https://taskbea
 The notify workflow uses TASKBEACON_ORG_DISPATCH_TOKEN; a fine-grained PAT requires target-repository Contents: Read and write and possibly organization approval, not merely Actions: write.
 
 Validation completed a real production-browser diagnostic with ten trials covering all factor cells, unchanged timing, eight synthetic correct responses, one wrong response and one omission. All three actual download formats are archived with SHA256 receipts. All 20 displayed arrays measured512×512 CSS pixels at the stage center. The public100-trial research plan was independently exercised through the real recorder with synthetic stage fixtures, not completed as a100-trial browser run. See `validation/browser_procedure.md` and `validation/browser_data_checks.json`.
+
+Each trial records the anonymous `subject_id`, the actual `schedule_seed` (134031 plus the subject code), and `run_mode`. The saved plan lists the exact item and target interval for each trial. Phase stimulus IDs identify the actual signal and null images, the fixation or the response prompt. Blank phases have no stimulus ID. The archived 2026-08-31 outputs predate these fields.
+
+The standard URL runs 100 trials. Add `&diagnostic=1` for the ten-trial software check, with the same display and response durations. The shared runner's demo details set `run_mode=demo` in either configuration. Other sessions use `qa` for diagnostic runs and `human` for the full configuration. Only consider full, independently screened participant runs for analysis. The viewport must stay at least 600 CSS pixels on both axes. Stage entry rechecks this bound.
 
 ## 2. Task Flow
 

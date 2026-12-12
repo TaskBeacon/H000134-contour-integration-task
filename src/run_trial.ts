@@ -1,10 +1,11 @@
 import {set_trial_context,type TrialBuilder,type StimBank,type StimRef} from 'psyflow-web';
-import {decode,score,type Settings} from './utils';
+import {decode,score,requireViewport,type Settings} from './utils';
 export function run_trial(trial:TrialBuilder,condition:string,{settings,stimBank}:{settings:Settings;stimBank:StimBank}):TrialBuilder{
  const spec=decode(condition),triggers=settings.triggers as Record<string,number>;
- Object.entries({...spec,material_version:settings.material_version,diagnostic:Boolean(settings.diagnostic),physical_calibration:false}).forEach(([k,v])=>trial.setTrialState(k,v));
- const unit=(phase:string,stims:StimRef[],keys:string[]=[],duration:number|null=null)=>{const u=trial.unit(phase).addStim(...stims);
-  set_trial_context(u,{trial_id:trial.trial_id,phase,deadline_s:duration,valid_keys:keys,block_id:trial.block_id,condition_id:spec.bend_condition,stim_id:spec.item_id,task_factors:{...spec}});return u;};
+ Object.entries({...spec,subject_id:Number(settings.subject_id),schedule_seed:settings.schedule_seed,
+  run_mode:settings.preview_mode==='demo'?'demo':settings.diagnostic?'qa':'human',material_version:settings.material_version,diagnostic:Boolean(settings.diagnostic),physical_calibration:false}).forEach(([k,v])=>trial.setTrialState(k,v));
+ const unit=(phase:string,stims:StimRef[],keys:string[]=[],duration:number|null=null)=>{const u=trial.unit(phase).addStim(...stims).when(requireViewport);
+  set_trial_context(u,{trial_id:trial.trial_id,phase,deadline_s:duration,valid_keys:keys,block_id:trial.block_id,condition_id:spec.bend_condition,stim_id:stims[0]?.key??null,task_factors:{...spec}});return u;};
  unit('fixation',[stimBank.get('fixation')],[],Number(settings.fixation_duration)).show({duration:Number(settings.fixation_duration),onset_trigger:triggers.fixation_onset}).to_dict();
  for(const [interval,phase] of [[1,'interval_one'],[2,'interval_two']] as const){
   const kind=interval===spec.target_interval?'signal':'null';

@@ -2,7 +2,7 @@
 
 Canonical: T000134-contour-integration-task. Derived: H000134-contour-integration-task. Full public protocol is identical100trials in2blocks; no shortened public preview. Source-only task, using actual origin/main runtime91d0537ornewer.
 
-The public `run(root)` entry always selects the 100-trial research YAML. The unshipped browser-validation harness explicitly calls `run(root,true)` with byte-identical canonical `config/config_qa.yaml`: ten trials spanning all five bends and both target intervals, unchanged phase timing. Browser acceptance covers this diagnostic session, not a completed 100-trial browser run. All 100 research trials, 603 stages including instruction/break/goodbye, two 50-trial blocks and omission denominators are separately exercised through the real ExecutionRecorder using clearly synthetic stage fixtures (`validation/full_research_recorder.json`).
+The public `run(root)` entry defaults to the 100-trial research YAML. The explicit query parameter `diagnostic=1` selects the ten-trial QA configuration. Demo details have their own run-mode label in either case. The unshipped browser-validation harness explicitly calls `run(root,true)` with byte-identical canonical `config/config_qa.yaml`: ten trials spanning all five bends and both target intervals, unchanged phase timing. Browser acceptance covers this diagnostic session, not a completed 100-trial browser run. All 100 research trials, 603 stages including instruction/break/goodbye, two 50-trial blocks and omission denominators are separately exercised through the real ExecutionRecorder using clearly synthetic stage fixtures (`validation/full_research_recorder.json`).
 
 | Contract | Native | Web |
 |---|---|---|
